@@ -1,0 +1,14 @@
+/*
+  Add to your router (routes/api.php):
+
+  if ($route === 'laundry') {
+      require_once __DIR__ . '/../controllers/LaundryController.php';
+  }
+
+  This will forward requests like:
+  - GET ?route=laundry
+  - POST ?route=laundry
+  - PUT ?route=laundry&id=123
+  - DELETE ?route=laundry&id=123
+
+*/

@@ -1,0 +1,17 @@
+/*
+  Snippet to add to your backend `routes/api.php` (or router) so the route
+  `?route=layanan` is handled by the new controller.
+
+  Example integration (append in switch or conditional routing logic):
+
+  // when route == 'layanan' -> include controller
+  if ($route === 'layanan') {
+      require_once __DIR__ . '/../controllers/LayananController.php';
+      // LayananController handles request method and exits with JSON
+  }
+
+  For update/delete with id: call `?route=layanan&id=123` and use PUT/DELETE methods.
+
+  Place this snippet into your router so requests to `?route=layanan` are forwarded
+  to the controller above.
+*/
